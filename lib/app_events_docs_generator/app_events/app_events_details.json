@@ -1,37 +1,8 @@
 [
   {
-    "eventId": "ace:resize",
-    "filePath": "/frontend/discourse/admin/components/admin-theme-editor.gjs",
-    "lineNumber": 118,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "topic-entrance:show",
-    "filePath": "/frontend/discourse/app/components/basic-topic-list.gjs",
-    "lineNumber": 72,
-    "args": [
-      {
-        "argValue": [
-          {
-            "key": "topic",
-            "valueType": "variable"
-          },
-          {
-            "key": "position",
-            "valueType": "called_function"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
     "eventId": "bookmarks:changed",
     "filePath": "/frontend/discourse/app/components/bookmark-list.gjs",
-    "lineNumber": 54,
+    "lineNumber": 57,
     "args": [
       {
         "argValue": "null",
@@ -49,7 +20,7 @@
   {
     "eventId": "bookmarks:changed",
     "filePath": "/frontend/discourse/app/components/bookmark-list.gjs",
-    "lineNumber": 85,
+    "lineNumber": 88,
     "args": [
       {
         "argValue": "savedData1",
@@ -67,7 +38,7 @@
   {
     "eventId": "card:show",
     "filePath": "/frontend/discourse/app/components/card-contents-base.js",
-    "lineNumber": 64,
+    "lineNumber": 157,
     "args": [
       {
         "argValue": "username",
@@ -88,9 +59,9 @@
     "comments": null
   },
   {
-    "eventId": "user-card:show",
+    "eventId": "this.eventPrefix:show",
     "filePath": "/frontend/discourse/app/components/card-contents-base.js",
-    "lineNumber": 89,
+    "lineNumber": 181,
     "args": [
       {
         "argValue": [
@@ -106,9 +77,9 @@
     "comments": null
   },
   {
-    "eventId": "user-card:after-show",
+    "eventId": "this.eventPrefix:after-show",
     "filePath": "/frontend/discourse/app/components/card-contents-base.js",
-    "lineNumber": 94,
+    "lineNumber": 205,
     "args": [
       {
         "argValue": [
@@ -126,84 +97,168 @@
   {
     "eventId": "card:hide",
     "filePath": "/frontend/discourse/app/components/card-contents-base.js",
-    "lineNumber": 270,
+    "lineNumber": 363,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:find-similar",
     "filePath": "/frontend/discourse/app/components/composer-body.js",
-    "lineNumber": 57,
+    "lineNumber": 78,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:resized",
     "filePath": "/frontend/discourse/app/components/composer-body.js",
-    "lineNumber": 73,
+    "lineNumber": 91,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:opened",
     "filePath": "/frontend/discourse/app/components/composer-body.js",
-    "lineNumber": 81,
+    "lineNumber": 98,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "composer:typing-paused",
+    "filePath": "/frontend/discourse/app/components/composer-body.js",
+    "lineNumber": 163,
+    "args": [
+      {
+        "argValue": "composer",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:opened",
+    "filePath": "/frontend/discourse/app/components/composer-body.js",
+    "lineNumber": 176,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:resize-started",
     "filePath": "/frontend/discourse/app/components/composer-container.gjs",
-    "lineNumber": 51,
+    "lineNumber": 208,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:div-resizing",
     "filePath": "/frontend/discourse/app/components/composer-container.gjs",
-    "lineNumber": 55,
+    "lineNumber": 212,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:resize-ended",
     "filePath": "/frontend/discourse/app/components/composer-container.gjs",
-    "lineNumber": 66,
+    "lineNumber": 226,
     "args": [],
-    "comments": null
+    "comments": "Announced before persisting, because the write can throw — storage quota —\nand a subscriber that undoes its own drag-time state has to hear the end of\nevery resize regardless."
   },
   {
     "eventId": "composer:resized",
     "filePath": "/frontend/discourse/app/components/composer-container.gjs",
-    "lineNumber": 72,
+    "lineNumber": 236,
     "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "this.composerEventPrefix:replace-text",
+    "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
+    "lineNumber": 300,
+    "args": [
+      {
+        "argValue": "match1",
+        "argType": "variable",
+        "argPosition": 1
+      },
+      {
+        "argValue": "replacement1",
+        "argType": "variable",
+        "argPosition": 2
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer-messages:create",
+    "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
+    "lineNumber": 305,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "extraClass",
+            "valueType": "string"
+          },
+          {
+            "key": "templateName",
+            "valueType": "string"
+          },
+          {
+            "key": "body",
+            "valueType": "variable"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:reply-changed",
+    "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
+    "lineNumber": 347,
+    "args": [
+      {
+        "argValue": "this.composer.model",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
     "comments": null
   },
   {
     "eventId": "this.composerEventPrefix:will-open",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 182,
+    "lineNumber": 470,
     "args": [],
     "comments": null
   },
   {
     "eventId": "this.composerEventPrefix:will-close",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 186,
+    "lineNumber": 474,
     "args": [],
     "comments": null
   },
   {
     "eventId": "this.composerEventPrefix:closed",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 188,
+    "lineNumber": 476,
     "args": [],
     "comments": "need to wait a bit for the \"slide down\" transition of the composer"
   },
   {
+    "eventId": "composer:refresh-preview",
+    "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
+    "lineNumber": 577,
+    "args": [],
+    "comments": null
+  },
+  {
     "eventId": "this.composerEventPrefix:replace-text",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 511,
+    "lineNumber": 655,
     "args": [
       {
         "argValue": "matchingPlaceholder1.index1",
@@ -235,25 +290,7 @@
   {
     "eventId": "this.composerEventPrefix:replace-text",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 537,
-    "args": [
-      {
-        "argValue": "match1",
-        "argType": "variable",
-        "argPosition": 1
-      },
-      {
-        "argValue": "replacement1",
-        "argType": "variable",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "this.composerEventPrefix:replace-text",
-    "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 597,
+    "lineNumber": 724,
     "args": [
       {
         "argValue": "matchingPlaceholder1.index1",
@@ -285,7 +322,7 @@
   {
     "eventId": "this.composerEventPrefix:apply-surround",
     "filePath": "/frontend/discourse/app/components/composer-editor.gjs",
-    "lineNumber": 614,
+    "lineNumber": 746,
     "args": [
       {
         "argValue": "[grid]",
@@ -316,23 +353,9 @@
     "comments": null
   },
   {
-    "eventId": "inserted-custom-html:this.name",
-    "filePath": "/frontend/discourse/app/components/custom-html.js",
-    "lineNumber": 34,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "destroyed-custom-html:this.name",
-    "filePath": "/frontend/discourse/app/components/custom-html.js",
-    "lineNumber": 41,
-    "args": [],
-    "comments": null
-  },
-  {
     "eventId": "d-editor:preview-click-user-card",
     "filePath": "/frontend/discourse/app/components/d-editor-preview.gjs",
-    "lineNumber": 20,
+    "lineNumber": 19,
     "args": [
       {
         "argValue": "event1.target",
@@ -350,7 +373,7 @@
   {
     "eventId": "d-editor:preview-click-group-card",
     "filePath": "/frontend/discourse/app/components/d-editor-preview.gjs",
-    "lineNumber": 23,
+    "lineNumber": 22,
     "args": [
       {
         "argValue": "event1.target",
@@ -368,7 +391,7 @@
   {
     "eventId": "keyboard-visibility-change",
     "filePath": "/frontend/discourse/app/components/d-virtual-height.gjs",
-    "lineNumber": 59,
+    "lineNumber": 68,
     "args": [
       {
         "argValue": "keyboardVisible",
@@ -381,7 +404,7 @@
   {
     "eventId": "topic:scrolled",
     "filePath": "/frontend/discourse/app/components/discourse-topic.js",
-    "lineNumber": 102,
+    "lineNumber": 91,
     "args": [
       {
         "argValue": "offset",
@@ -392,22 +415,27 @@
     "comments": "Trigger a scrolled event"
   },
   {
-    "eventId": "topic-entrance:show",
-    "filePath": "/frontend/discourse/app/components/featured-topic.gjs",
-    "lineNumber": 14,
+    "eventId": "topic:toggle-progress-expansion",
+    "filePath": "/frontend/discourse/app/components/embed-mode-composer.gjs",
+    "lineNumber": 116,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "topic:toggle-progress-expansion",
+    "filePath": "/frontend/discourse/app/components/embed-topic-footer.gjs",
+    "lineNumber": 68,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "embed-composer:reply-to-post",
+    "filePath": "/frontend/discourse/app/components/embed-topic-footer.gjs",
+    "lineNumber": 86,
     "args": [
       {
-        "argValue": [
-          {
-            "key": "topic",
-            "valueType": "property"
-          },
-          {
-            "key": "position",
-            "valueType": "called_function"
-          }
-        ],
-        "argType": "object",
+        "argValue": "null",
+        "argType": "null",
         "argPosition": 1
       }
     ],
@@ -416,7 +444,7 @@
   {
     "eventId": "group:leave",
     "filePath": "/frontend/discourse/app/components/group-membership-button.gjs",
-    "lineNumber": 41,
+    "lineNumber": 37,
     "args": [
       {
         "argValue": "model1",
@@ -429,7 +457,7 @@
   {
     "eventId": "group:join",
     "filePath": "/frontend/discourse/app/components/group-membership-button.gjs",
-    "lineNumber": 53,
+    "lineNumber": 49,
     "args": [
       {
         "argValue": "group1",
@@ -442,7 +470,7 @@
   {
     "eventId": "topic-header:trigger-this.args.type-card",
     "filePath": "/frontend/discourse/app/components/header/topic/participant.gjs",
-    "lineNumber": 19,
+    "lineNumber": 17,
     "args": [
       {
         "argValue": "this.args.username",
@@ -463,31 +491,9 @@
     "comments": null
   },
   {
-    "eventId": "topic-entrance:show",
-    "filePath": "/frontend/discourse/app/components/mobile-category-topic.gjs",
-    "lineNumber": 19,
-    "args": [
-      {
-        "argValue": [
-          {
-            "key": "topic",
-            "valueType": "property"
-          },
-          {
-            "key": "position",
-            "valueType": "called_function"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
     "eventId": "header:show-topic",
     "filePath": "/frontend/discourse/app/components/modal/convert-to-public-topic.gjs",
-    "lineNumber": 31,
+    "lineNumber": 30,
     "args": [
       {
         "argValue": "topic1",
@@ -498,9 +504,35 @@
     "comments": null
   },
   {
+    "eventId": "create-invite:saved",
+    "filePath": "/frontend/discourse/app/components/modal/create-invite-with-roles.gjs",
+    "lineNumber": 303,
+    "args": [
+      {
+        "argValue": "this.invite",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "create-invite:saved",
+    "filePath": "/frontend/discourse/app/components/modal/create-invite.gjs",
+    "lineNumber": 184,
+    "args": [
+      {
+        "argValue": "this.invite",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "flag:created",
     "filePath": "/frontend/discourse/app/components/modal/flag.gjs",
-    "lineNumber": 177,
+    "lineNumber": 203,
     "args": [
       {
         "argValue": [
@@ -514,6 +546,65 @@
           }
         ],
         "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:insert-text",
+    "filePath": "/frontend/discourse/app/components/modal/gifs.gjs",
+    "lineNumber": 40,
+    "args": [
+      {
+        "argValue": "markup1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:add-files",
+    "filePath": "/frontend/discourse/app/components/modal/share-target.gjs",
+    "lineNumber": 91,
+    "args": [
+      {
+        "argValue": "files1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "nested-replies:scroll-restored",
+    "filePath": "/frontend/discourse/app/components/nested/post.gjs",
+    "lineNumber": 118,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "nested-replies:post-unregistered",
+    "filePath": "/frontend/discourse/app/components/nested/post.gjs",
+    "lineNumber": 174,
+    "args": [
+      {
+        "argValue": "this.args.post",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "nested-replies:post-registered",
+    "filePath": "/frontend/discourse/app/components/nested/post.gjs",
+    "lineNumber": 569,
+    "args": [
+      {
+        "argValue": "this.args.post",
+        "argType": "property",
         "argPosition": 1
       }
     ],
@@ -535,7 +626,7 @@
   {
     "eventId": "post-stream:gap-expanded",
     "filePath": "/frontend/discourse/app/components/post/gap.gjs",
-    "lineNumber": 26,
+    "lineNumber": 25,
     "args": [
       {
         "argValue": [
@@ -553,7 +644,7 @@
   {
     "eventId": "page:like-toggled",
     "filePath": "/frontend/discourse/app/components/post.gjs",
-    "lineNumber": 237,
+    "lineNumber": 250,
     "args": [
       {
         "argValue": "post1",
@@ -570,8 +661,8 @@
   },
   {
     "eventId": "reviewablenote:created",
-    "filePath": "/frontend/discourse/app/components/reviewable-refresh/note-form.gjs",
-    "lineNumber": 62,
+    "filePath": "/frontend/discourse/app/components/reviewable/note-form.gjs",
+    "lineNumber": 108,
     "args": [
       {
         "argValue": "data1",
@@ -594,21 +685,34 @@
   {
     "eventId": "search-menu:search_menu_opened",
     "filePath": "/frontend/discourse/app/components/search-menu.gjs",
-    "lineNumber": 137,
+    "lineNumber": 176,
     "args": [],
     "comments": null
   },
   {
     "eventId": "sidebar-hamburger-dropdown:rendered",
     "filePath": "/frontend/discourse/app/components/sidebar/hamburger-dropdown.gjs",
-    "lineNumber": 25,
+    "lineNumber": 31,
     "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "tag-info:updated",
+    "filePath": "/frontend/discourse/app/components/tag-settings.gjs",
+    "lineNumber": 195,
+    "args": [
+      {
+        "argValue": "result1.tag_settings.id",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
     "comments": null
   },
   {
     "eventId": "user-menu:tab-click",
     "filePath": "/frontend/discourse/app/components/user-menu/menu.gjs",
-    "lineNumber": 262,
+    "lineNumber": 279,
     "args": [
       {
         "argValue": "tab1.id",
@@ -621,14 +725,28 @@
   {
     "eventId": "user-menu:rendered",
     "filePath": "/frontend/discourse/app/components/user-menu/menu.gjs",
-    "lineNumber": 267,
+    "lineNumber": 284,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "full-page-search:collapse-filters",
+    "filePath": "/frontend/discourse/app/controllers/full-page-search.js",
+    "lineNumber": 684,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "full-page-search:trigger-search",
+    "filePath": "/frontend/discourse/app/controllers/full-page-search.js",
+    "lineNumber": 688,
     "args": [],
     "comments": null
   },
   {
     "eventId": "search:search_result_view",
     "filePath": "/frontend/discourse/app/controllers/full-page-search.js",
-    "lineNumber": 491,
+    "lineNumber": 873,
     "args": [
       {
         "argValue": [
@@ -644,16 +762,104 @@
     "comments": null
   },
   {
-    "eventId": "full-page-search:trigger-search",
-    "filePath": "/frontend/discourse/app/controllers/full-page-search.js",
-    "lineNumber": 599,
-    "args": [],
+    "eventId": "nested-replies:child-created",
+    "filePath": "/frontend/discourse/app/controllers/nested.js",
+    "lineNumber": 895,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "topicId",
+            "valueType": "variable"
+          },
+          {
+            "key": "post",
+            "valueType": "property"
+          },
+          {
+            "key": "parentPostNumber",
+            "valueType": "called_function"
+          },
+          {
+            "key": "isOwnPost",
+            "valueType": "undefined"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "nested-replies:activity-changed",
+    "filePath": "/frontend/discourse/app/controllers/nested.js",
+    "lineNumber": 935,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "topicId",
+            "valueType": "variable"
+          },
+          {
+            "key": "postId",
+            "valueType": "property"
+          },
+          {
+            "key": "type",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "embed-composer:reply-to-post",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 633,
+    "args": [
+      {
+        "argValue": "post",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
     "comments": null
   },
   {
     "eventId": "composer:insert-block",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 535,
+    "lineNumber": 635,
+    "args": [
+      {
+        "argValue": "quotedText",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "topic:quote-post",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 644,
+    "args": [
+      {
+        "argValue": "quoteEvent",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:insert-block",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 678,
     "args": [
       {
         "argValue": "quotedText",
@@ -666,7 +872,7 @@
   {
     "eventId": "topic:current-post-changed",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 585,
+    "lineNumber": 727,
     "args": [
       {
         "argValue": [
@@ -684,7 +890,7 @@
   {
     "eventId": "topic:current-post-scrolled",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 592,
+    "lineNumber": 734,
     "args": [
       {
         "argValue": [
@@ -706,7 +912,7 @@
   {
     "eventId": "page:compose-reply",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 755,
+    "lineNumber": 894,
     "args": [
       {
         "argValue": "topic",
@@ -717,9 +923,22 @@
     "comments": null
   },
   {
+    "eventId": "embed-composer:reply-to-post",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 906,
+    "args": [
+      {
+        "argValue": "post",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "composer:insert-block",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 777,
+    "lineNumber": 908,
     "args": [
       {
         "argValue": "quotedText.trim",
@@ -730,9 +949,48 @@
     "comments": null
   },
   {
+    "eventId": "composer:insert-block",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 925,
+    "args": [
+      {
+        "argValue": "quotedText.trim",
+        "argType": "called_function",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "embed-composer:edit-post",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 1110,
+    "args": [
+      {
+        "argValue": "post",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "topic:edit-post",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 1115,
+    "args": [
+      {
+        "argValue": "editEvent",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "topic:jump-to-post",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 1085,
+    "lineNumber": 1218,
     "args": [
       {
         "argValue": "this.get",
@@ -743,9 +1001,35 @@
     "comments": null
   },
   {
+    "eventId": "header:update-topic",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 1723,
+    "args": [
+      {
+        "argValue": "topic",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "header:update-topic",
+    "filePath": "/frontend/discourse/app/controllers/topic.js",
+    "lineNumber": 1886,
+    "args": [
+      {
+        "argValue": "topic",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "topic:jump-to-post",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 1478,
+    "lineNumber": 2200,
     "args": [
       {
         "argValue": "postId",
@@ -758,7 +1042,7 @@
   {
     "eventId": "bookmarks:changed",
     "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 1510,
+    "lineNumber": 2226,
     "args": [
       {
         "argValue": "bookmarkFormData.saveData",
@@ -774,50 +1058,30 @@
     "comments": null
   },
   {
-    "eventId": "header:update-topic",
-    "filePath": "/frontend/discourse/app/controllers/topic.js",
-    "lineNumber": 1843,
-    "args": [
-      {
-        "argValue": "topic",
-        "argType": "variable",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
     "eventId": "dom:clean",
     "filePath": "/frontend/discourse/app/instance-initializers/clean-dom-on-route-change.js",
-    "lineNumber": 28,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "site-header:force-refresh",
-    "filePath": "/frontend/discourse/app/instance-initializers/narrow-desktop.js",
-    "lineNumber": 26,
+    "lineNumber": 35,
     "args": [],
     "comments": null
   },
   {
     "eventId": "cta:shown",
     "filePath": "/frontend/discourse/app/instance-initializers/signup-cta.js",
-    "lineNumber": 67,
+    "lineNumber": 72,
     "args": [],
     "comments": null
   },
   {
     "eventId": "notifications:changed",
     "filePath": "/frontend/discourse/app/instance-initializers/subscribe-user-notifications.js",
-    "lineNumber": 160,
+    "lineNumber": 168,
     "args": [],
     "comments": null
   },
   {
     "eventId": "header:update-topic",
     "filePath": "/frontend/discourse/app/instance-initializers/subscribe-user-notifications.js",
-    "lineNumber": 168,
+    "lineNumber": 176,
     "args": [
       {
         "argValue": "null",
@@ -835,10 +1099,23 @@
   {
     "eventId": "user-status:changed",
     "filePath": "/frontend/discourse/app/instance-initializers/subscribe-user-notifications.js",
-    "lineNumber": 233,
+    "lineNumber": 193,
     "args": [
       {
         "argValue": "data",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "onboarding-step:completed",
+    "filePath": "/frontend/discourse/app/lib/admin-onboarding.js",
+    "lineNumber": 74,
+    "args": [
+      {
+        "argValue": "step",
         "argType": "variable",
         "argPosition": 1
       }
@@ -861,7 +1138,7 @@
   {
     "eventId": "desktop-notification-opened",
     "filePath": "/frontend/discourse/app/lib/desktop-notifications.js",
-    "lineNumber": 179,
+    "lineNumber": 185,
     "args": [
       {
         "argValue": [
@@ -879,7 +1156,7 @@
   {
     "eventId": "this.flagCreatedEvent",
     "filePath": "/frontend/discourse/app/lib/flag-targets/flag.js",
-    "lineNumber": 15,
+    "lineNumber": 18,
     "args": [
       {
         "argValue": "flagModal.args.model.flagModel",
@@ -910,6 +1187,13 @@
         "argPosition": 1
       }
     ],
+    "comments": null
+  },
+  {
+    "eventId": "site-header:force-refresh",
+    "filePath": "/frontend/discourse/app/lib/narrow-desktop.js",
+    "lineNumber": 24,
+    "args": [],
     "comments": null
   },
   {
@@ -945,7 +1229,7 @@
   {
     "eventId": "REFRESH_USER_SIDEBAR_CATEGORIES_SECTION_COUNTS_APP_EVENT_NAME",
     "filePath": "/frontend/discourse/app/lib/plugin-api.gjs",
-    "lineNumber": 2172,
+    "lineNumber": 2480,
     "args": [],
     "comments": null
   },
@@ -968,35 +1252,9 @@
     "comments": null
   },
   {
-    "eventId": "this.eventPrefix:insert-text",
-    "filePath": "/frontend/discourse/app/lib/textarea-text-manipulation.js",
-    "lineNumber": 447,
-    "args": [
-      {
-        "argValue": "table",
-        "argType": "variable",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "this.eventPrefix:insert-text",
-    "filePath": "/frontend/discourse/app/lib/textarea-text-manipulation.js",
-    "lineNumber": 501,
-    "args": [
-      {
-        "argValue": "markdown",
-        "argType": "variable",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
     "eventId": "bookmarks:changed",
     "filePath": "/frontend/discourse/app/lib/topic-bookmark-manager.js",
-    "lineNumber": 57,
+    "lineNumber": 60,
     "args": [
       {
         "argValue": "bookmarkFormData.saveData",
@@ -1014,25 +1272,18 @@
   {
     "eventId": "this.composerEventPrefix:uploads-aborted",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 132,
+    "lineNumber": 189,
     "args": [],
     "comments": null
   },
   {
-    "eventId": "this.composerEventPrefix:uploads-aborted",
+    "eventId": "composer:upload-progress:file.id",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 181,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "this.composerEventPrefix:upload-cancelled",
-    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 288,
+    "lineNumber": 298,
     "args": [
       {
-        "argValue": "file.id",
-        "argType": "property",
+        "argValue": "percentage",
+        "argType": "variable",
         "argPosition": 1
       }
     ],
@@ -1041,7 +1292,7 @@
   {
     "eventId": "this.composerEventPrefix:upload-started",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 345,
+    "lineNumber": 330,
     "args": [
       {
         "argValue": "file.name",
@@ -1054,7 +1305,7 @@
   {
     "eventId": "this.composerEventPrefix:upload-success",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 390,
+    "lineNumber": 375,
     "args": [
       {
         "argValue": "file.name",
@@ -1072,21 +1323,55 @@
   {
     "eventId": "this.composerEventPrefix:all-uploads-complete",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 397,
+    "lineNumber": 382,
     "args": [],
     "comments": null
   },
   {
     "eventId": "this.composerEventPrefix:uploads-cancelled",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 418,
+    "lineNumber": 406,
     "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "this.composerEventPrefix:uploader-ready",
+    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
+    "lineNumber": 420,
+    "args": [],
+    "comments": "Signals that the uploader is bound and ready to accept files via the\n`${composerEventPrefix}:add-files` event, e.g. for content shared into\nthe composer through the Web Share Target."
+  },
+  {
+    "eventId": "this.composerEventPrefix:uploads-aborted",
+    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
+    "lineNumber": 424,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "this.composerEventPrefix:uploads-preprocessing-complete",
+    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
+    "lineNumber": 482,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "this.composerEventPrefix:upload-cancelled",
+    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
+    "lineNumber": 558,
+    "args": [
+      {
+        "argValue": "file.id",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
     "comments": null
   },
   {
     "eventId": "this.composerEventPrefix:upload-error",
     "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 439,
+    "lineNumber": 584,
     "args": [
       {
         "argValue": "file",
@@ -1097,16 +1382,9 @@
     "comments": null
   },
   {
-    "eventId": "this.composerEventPrefix:uploads-preprocessing-complete",
-    "filePath": "/frontend/discourse/app/lib/uppy/composer-upload.js",
-    "lineNumber": 514,
-    "args": [],
-    "comments": null
-  },
-  {
     "eventId": "upload-mixin:this.config.id:upload-success",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 252,
+    "lineNumber": 290,
     "args": [
       {
         "argValue": "file.name",
@@ -1124,7 +1402,7 @@
   {
     "eventId": "upload-mixin:this.config.id:upload-success",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 273,
+    "lineNumber": 313,
     "args": [
       {
         "argValue": "file.name",
@@ -1142,10 +1420,10 @@
   {
     "eventId": "upload-mixin:this.config.id:upload-cancelled",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 307,
+    "lineNumber": 451,
     "args": [
       {
-        "argValue": "file.id",
+        "argValue": "data.fileId",
         "argType": "property",
         "argPosition": 1
       }
@@ -1155,14 +1433,14 @@
   {
     "eventId": "upload-mixin:this.config.id:uploads-cancelled",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 349,
+    "lineNumber": 464,
     "args": [],
     "comments": null
   },
   {
     "eventId": "upload-mixin:this.config.id:in-progress-uploads",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 385,
+    "lineNumber": 502,
     "args": [
       {
         "argValue": "this.inProgressUploads",
@@ -1175,19 +1453,36 @@
   {
     "eventId": "upload-mixin:this.config.id:all-uploads-complete",
     "filePath": "/frontend/discourse/app/lib/uppy/uppy-upload.js",
-    "lineNumber": 575,
+    "lineNumber": 642,
     "args": [],
     "comments": null
   },
   {
+    "eventId": "nested:scroll-to-target",
+    "filePath": "/frontend/discourse/app/lib/url.js",
+    "lineNumber": 364,
+    "args": [],
+    "comments": "The nested context view caches its scroll target in the\ncomponent's lifecycle, so a plain refresh() wouldn't re-trigger\nit. Fire an event the view listens for instead."
+  },
+  {
     "eventId": "post:highlight",
     "filePath": "/frontend/discourse/app/lib/url.js",
-    "lineNumber": 366,
+    "lineNumber": 494,
     "args": [
       {
         "argValue": "closest",
         "argType": "variable",
         "argPosition": 1
+      },
+      {
+        "argValue": [
+          {
+            "key": "highlightQuote",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 2
       }
     ],
     "comments": null
@@ -1215,237 +1510,9 @@
     "comments": null
   },
   {
-    "eventId": "composer:reply-reloaded",
-    "filePath": "/frontend/discourse/app/models/composer.js",
-    "lineNumber": 1011,
-    "args": [
-      {
-        "argValue": "this",
-        "argType": "this",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "composer:reply-reloaded",
-    "filePath": "/frontend/discourse/app/models/composer.js",
-    "lineNumber": 1030,
-    "args": [
-      {
-        "argValue": "this",
-        "argType": "this",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "post:created",
-    "filePath": "/frontend/discourse/app/models/composer.js",
-    "lineNumber": 1276,
-    "args": [
-      {
-        "argValue": "createdPost",
-        "argType": "variable",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "topic:created",
-    "filePath": "/frontend/discourse/app/models/composer.js",
-    "lineNumber": 1278,
-    "args": [
-      {
-        "argValue": "createdPost",
-        "argType": "variable",
-        "argPosition": 1
-      },
-      {
-        "argValue": "this",
-        "argType": "this",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "post-stream:filter-replies",
-    "filePath": "/frontend/discourse/app/models/post-stream.js",
-    "lineNumber": 278,
-    "args": [
-      {
-        "argValue": [
-          {
-            "key": "topic_id",
-            "valueType": "property"
-          },
-          {
-            "key": "post_number",
-            "valueType": "variable"
-          },
-          {
-            "key": "post_id",
-            "valueType": "variable"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "post-stream:filter-upwards",
-    "filePath": "/frontend/discourse/app/models/post-stream.js",
-    "lineNumber": 305,
-    "args": [
-      {
-        "argValue": [
-          {
-            "key": "topic_id",
-            "valueType": "property"
-          },
-          {
-            "key": "post_id",
-            "valueType": "variable"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "post:show-revision",
-    "filePath": "/frontend/discourse/app/models/post-stream.js",
-    "lineNumber": 1306,
-    "args": [
-      {
-        "argValue": "copy.postNumber",
-        "argType": "property",
-        "argPosition": 1
-      },
-      {
-        "argValue": "copy.revisionNumber",
-        "argType": "property",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "bookmarks:changed",
-    "filePath": "/frontend/discourse/app/models/post.js",
-    "lineNumber": 688,
-    "args": [
-      {
-        "argValue": "data",
-        "argType": "variable",
-        "argPosition": 1
-      },
-      {
-        "argValue": [
-          {
-            "key": "target",
-            "valueType": "string"
-          },
-          {
-            "key": "targetId",
-            "valueType": "property"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "bookmarks:changed",
-    "filePath": "/frontend/discourse/app/models/post.js",
-    "lineNumber": 708,
-    "args": [
-      {
-        "argValue": "null",
-        "argType": "null",
-        "argPosition": 1
-      },
-      {
-        "argValue": [
-          {
-            "key": "target",
-            "valueType": "string"
-          },
-          {
-            "key": "targetId",
-            "valueType": "property"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "bookmarks:changed",
-    "filePath": "/frontend/discourse/app/models/topic.js",
-    "lineNumber": 715,
-    "args": [
-      {
-        "argValue": "null",
-        "argType": "null",
-        "argPosition": 1
-      },
-      {
-        "argValue": "bookmark.attachedTo",
-        "argType": "called_function",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "do-not-disturb:changed",
-    "filePath": "/frontend/discourse/app/models/user.js",
-    "lineNumber": 1291,
-    "args": [
-      {
-        "argValue": "this.do_not_disturb_until",
-        "argType": "property",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "user-drafts:changed",
-    "filePath": "/frontend/discourse/app/models/user.js",
-    "lineNumber": 1297,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "user-reviewable-count:changed",
-    "filePath": "/frontend/discourse/app/models/user.js",
-    "lineNumber": 1302,
-    "args": [
-      {
-        "argValue": "count",
-        "argType": "variable",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
     "eventId": "page:topic-loaded",
     "filePath": "/frontend/discourse/app/routes/topic/from-params.js",
-    "lineNumber": 94,
+    "lineNumber": 244,
     "args": [
       {
         "argValue": "topic",
@@ -1458,7 +1525,7 @@
   {
     "eventId": "post:highlight",
     "filePath": "/frontend/discourse/app/routes/topic/from-params.js",
-    "lineNumber": 99,
+    "lineNumber": 254,
     "args": [
       {
         "argValue": "closest",
@@ -1469,16 +1536,29 @@
     "comments": "Highlight our post after the next render"
   },
   {
+    "eventId": "page:topic-loaded",
+    "filePath": "/frontend/discourse/app/routes/topic/from-params.js",
+    "lineNumber": 533,
+    "args": [
+      {
+        "argValue": "model.topic",
+        "argType": "property",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "header:hide-topic",
     "filePath": "/frontend/discourse/app/routes/topic.js",
-    "lineNumber": 403,
+    "lineNumber": 365,
     "args": [],
     "comments": null
   },
   {
     "eventId": "header:update-topic",
     "filePath": "/frontend/discourse/app/routes/topic.js",
-    "lineNumber": 428,
+    "lineNumber": 390,
     "args": [
       {
         "argValue": "model",
@@ -1491,7 +1571,7 @@
   {
     "eventId": "count-updated:user.username_lower:key",
     "filePath": "/frontend/discourse/app/routes/user.js",
-    "lineNumber": 102,
+    "lineNumber": 111,
     "args": [
       {
         "argValue": "value",
@@ -1504,7 +1584,7 @@
   {
     "eventId": "composer:preview-toggled",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 163,
+    "lineNumber": 815,
     "args": [
       {
         "argValue": "this.isPreviewVisible",
@@ -1517,14 +1597,14 @@
   {
     "eventId": "composer:cancel-upload",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 673,
+    "lineNumber": 941,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:toolbar-popup-menu-button-clicked",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 702,
+    "lineNumber": 970,
     "args": [
       {
         "argValue": "menuItem",
@@ -1537,7 +1617,7 @@
   {
     "eventId": "composer-messages:create",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 794,
+    "lineNumber": 1059,
     "args": [
       {
         "argValue": [
@@ -1563,7 +1643,7 @@
   {
     "eventId": "composer-messages:create",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 804,
+    "lineNumber": 1069,
     "args": [
       {
         "argValue": [
@@ -1581,6 +1661,19 @@
           }
         ],
         "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:insert-block",
+    "filePath": "/frontend/discourse/app/services/composer.js",
+    "lineNumber": 1096,
+    "args": [
+      {
+        "argValue": "join",
+        "argType": "called_function",
         "argPosition": 1
       }
     ],
@@ -1589,21 +1682,21 @@
   {
     "eventId": "emoji-picker:close",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 913,
+    "lineNumber": 1219,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer-messages:close",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 918,
+    "lineNumber": 1224,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer-messages:create",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 969,
+    "lineNumber": 1276,
     "args": [
       {
         "argValue": [
@@ -1629,7 +1722,7 @@
   {
     "eventId": "composer-messages:create",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 993,
+    "lineNumber": 1302,
     "args": [
       {
         "argValue": [
@@ -1655,7 +1748,7 @@
   {
     "eventId": "composer-messages:create",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1002,
+    "lineNumber": 1311,
     "args": [
       {
         "argValue": [
@@ -1681,7 +1774,25 @@
   {
     "eventId": "composer-service:last-validated-at-updated",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1073,
+    "lineNumber": 1366,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "model",
+            "valueType": "variable"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer-service:last-validated-at-updated",
+    "filePath": "/frontend/discourse/app/services/composer.js",
+    "lineNumber": 1396,
     "args": [
       {
         "argValue": [
@@ -1699,21 +1810,21 @@
   {
     "eventId": "composer:saved",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1183,
+    "lineNumber": 1506,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:edited-post",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1201,
+    "lineNumber": 1524,
     "args": [],
     "comments": null
   },
   {
     "eventId": "header:update-topic",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1203,
+    "lineNumber": 1526,
     "args": [
       {
         "argValue": "composer.topic",
@@ -1726,7 +1837,7 @@
   {
     "eventId": "composer:created-post",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1208,
+    "lineNumber": 1531,
     "args": [
       {
         "argValue": [
@@ -1744,7 +1855,7 @@
   {
     "eventId": "post:highlight",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1211,
+    "lineNumber": 1534,
     "args": [
       {
         "argValue": "result.payload.post_number",
@@ -1762,7 +1873,7 @@
   {
     "eventId": "composer-service:last-validated-at-updated",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1282,
+    "lineNumber": 1610,
     "args": [
       {
         "argValue": [
@@ -1780,14 +1891,14 @@
   {
     "eventId": "composer:typed-reply",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1324,
+    "lineNumber": 1656,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:open",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1467,
+    "lineNumber": 1797,
     "args": [
       {
         "argValue": [
@@ -1805,7 +1916,7 @@
   {
     "eventId": "draft:destroyed",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1641,
+    "lineNumber": 1876,
     "args": [
       {
         "argValue": "key",
@@ -1818,35 +1929,35 @@
   {
     "eventId": "composer:cancelled",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1660,
+    "lineNumber": 1901,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:cancelled",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1675,
+    "lineNumber": 1916,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:cancelled",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1692,
+    "lineNumber": 1934,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer-service:last-validated-at-cleared",
     "filePath": "/frontend/discourse/app/services/composer.js",
-    "lineNumber": 1861,
+    "lineNumber": 1996,
     "args": [],
     "comments": null
   },
   {
     "eventId": "discourse:focus-changed",
     "filePath": "/frontend/discourse/app/services/document-title.js",
-    "lineNumber": 40,
+    "lineNumber": 51,
     "args": [
       {
         "argValue": "session.hasFocus",
@@ -1859,7 +1970,7 @@
   {
     "eventId": "interface-color:changed",
     "filePath": "/frontend/discourse/app/services/interface-color.js",
-    "lineNumber": 95,
+    "lineNumber": 129,
     "args": [
       {
         "argValue": "LIGHT_VALUE_FOR_COOKIE",
@@ -1872,7 +1983,7 @@
   {
     "eventId": "interface-color:changed",
     "filePath": "/frontend/discourse/app/services/interface-color.js",
-    "lineNumber": 113,
+    "lineNumber": 147,
     "args": [
       {
         "argValue": "DARK_VALUE_FOR_COOKIE",
@@ -1885,7 +1996,7 @@
   {
     "eventId": "interface-color:changed",
     "filePath": "/frontend/discourse/app/services/interface-color.js",
-    "lineNumber": 127,
+    "lineNumber": 161,
     "args": [
       {
         "argValue": "LIGHT_VALUE_FOR_COOKIE",
@@ -1898,7 +2009,7 @@
   {
     "eventId": "interface-color:changed",
     "filePath": "/frontend/discourse/app/services/interface-color.js",
-    "lineNumber": 136,
+    "lineNumber": 170,
     "args": [
       {
         "argValue": "DARK_VALUE_FOR_COOKIE",
@@ -1911,21 +2022,21 @@
   {
     "eventId": "quote-button:quote",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 339,
+    "lineNumber": 433,
     "args": [],
     "comments": null
   },
   {
     "eventId": "quote-button:edit",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 355,
+    "lineNumber": 449,
     "args": [],
     "comments": null
   },
   {
     "eventId": "topic:keyboard-trigger",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 527,
+    "lineNumber": 620,
     "args": [
       {
         "argValue": [
@@ -1943,29 +2054,7 @@
   {
     "eventId": "header:keyboard-trigger",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 531,
-    "args": [
-      {
-        "argValue": [
-          {
-            "key": "type",
-            "valueType": "string"
-          },
-          {
-            "key": "event",
-            "valueType": "variable"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 1
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "header:keyboard-trigger",
-    "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 540,
+    "lineNumber": 624,
     "args": [
       {
         "argValue": [
@@ -1987,7 +2076,29 @@
   {
     "eventId": "header:keyboard-trigger",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 547,
+    "lineNumber": 633,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "type",
+            "valueType": "string"
+          },
+          {
+            "key": "event",
+            "valueType": "variable"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "header:keyboard-trigger",
+    "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
+    "lineNumber": 640,
     "args": [
       {
         "argValue": [
@@ -2009,7 +2120,29 @@
   {
     "eventId": "keyboard:move-selection",
     "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
-    "lineNumber": 792,
+    "lineNumber": 901,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "articles",
+            "valueType": "variable"
+          },
+          {
+            "key": "selectedArticle",
+            "valueType": "variable"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": "Subscribed by Nested to trigger boundary load-more on last-post selection."
+  },
+  {
+    "eventId": "keyboard:move-selection",
+    "filePath": "/frontend/discourse/app/services/keyboard-shortcuts.js",
+    "lineNumber": 1088,
     "args": [
       {
         "argValue": [
@@ -2031,7 +2164,7 @@
   {
     "eventId": "topic:timings-sent",
     "filePath": "/frontend/discourse/app/services/screen-track.js",
-    "lineNumber": 208,
+    "lineNumber": 228,
     "args": [
       {
         "argValue": "data",
@@ -2044,7 +2177,7 @@
   {
     "eventId": "composer:insert-text",
     "filePath": "/frontend/discourse/app/services/search.js",
-    "lineNumber": 61,
+    "lineNumber": 91,
     "args": [
       {
         "argValue": "document.activeElement.href",
@@ -2067,7 +2200,7 @@
   {
     "eventId": "header:keyboard-trigger",
     "filePath": "/frontend/discourse/app/services/search.js",
-    "lineNumber": 68,
+    "lineNumber": 98,
     "args": [
       {
         "argValue": [
@@ -2084,8 +2217,75 @@
   },
   {
     "eventId": "composer:add-files",
+    "filePath": "/frontend/discourse/app/services/shared-content.js",
+    "lineNumber": 52,
+    "args": [
+      {
+        "argValue": "files",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "header:keyboard-trigger",
+    "filePath": "/frontend/discourse/app/static/command-center/providers/actions-provider.js",
+    "lineNumber": 484,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "type",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:cancel-upload",
+    "filePath": "/frontend/discourse/app/static/prosemirror/components/image-node-view.gjs",
+    "lineNumber": 421,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "fileId",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:cancel-upload",
+    "filePath": "/frontend/discourse/app/static/prosemirror/components/upload-placeholder-node-view.gjs",
+    "lineNumber": 44,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "fileId",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:add-files",
     "filePath": "/frontend/discourse/app/static/prosemirror/extensions/image.js",
-    "lineNumber": 438,
+    "lineNumber": 593,
     "args": [
       {
         "argValue": "undefined",
@@ -2106,22 +2306,14 @@
     "comments": null
   },
   {
-    "eventId": "composer-messages:create",
-    "filePath": "/frontend/discourse/app/static/prosemirror/extensions/mention.js",
-    "lineNumber": 251,
+    "eventId": "composer:cancel-upload",
+    "filePath": "/frontend/discourse/app/static/prosemirror/extensions/upload-placeholder.js",
+    "lineNumber": 75,
     "args": [
       {
         "argValue": [
           {
-            "key": "extraClass",
-            "valueType": "string"
-          },
-          {
-            "key": "templateName",
-            "valueType": "string"
-          },
-          {
-            "key": "body",
+            "key": "fileId",
             "valueType": "variable"
           }
         ],
@@ -2132,23 +2324,29 @@
     "comments": null
   },
   {
-    "eventId": "card:close",
-    "filePath": "/plugins/chat/assets/javascripts/discourse/components/chat/direct-message-button.gjs",
-    "lineNumber": 32,
-    "args": [],
+    "eventId": "blog:topic-edited",
+    "filePath": "/plugins/blog/assets/javascripts/discourse/initializers/discourse-blog.js",
+    "lineNumber": 50,
+    "args": [
+      {
+        "argValue": "undefined",
+        "argType": "undefined",
+        "argPosition": 1
+      }
+    ],
     "comments": null
   },
   {
-    "eventId": "chat:rerender-header",
-    "filePath": "/plugins/chat/assets/javascripts/discourse/components/chat-drawer.gjs",
-    "lineNumber": 79,
+    "eventId": "card:close",
+    "filePath": "/plugins/chat/assets/javascripts/discourse/components/chat/direct-message-button.gjs",
+    "lineNumber": 38,
     "args": [],
     "comments": null
   },
   {
     "eventId": "chat:toggle-expand",
     "filePath": "/plugins/chat/assets/javascripts/discourse/components/chat-drawer.gjs",
-    "lineNumber": 163,
+    "lineNumber": 128,
     "args": [
       {
         "argValue": "this.chatStateManager.isDrawerExpanded",
@@ -2172,51 +2370,14 @@
     "comments": null
   },
   {
-    "eventId": "chat:modify-selection",
+    "eventId": "chat:toggle-close",
     "filePath": "/plugins/chat/assets/javascripts/discourse/initializers/chat-keyboard-shortcuts.js",
-    "lineNumber": 76,
+    "lineNumber": 262,
     "args": [
       {
         "argValue": "event",
         "argType": "variable",
         "argPosition": 1
-      },
-      {
-        "argValue": [
-          {
-            "key": "type",
-            "valueType": "variable"
-          },
-          {
-            "key": "context",
-            "valueType": "property"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 2
-      }
-    ],
-    "comments": null
-  },
-  {
-    "eventId": "chat:open-insert-link-modal",
-    "filePath": "/plugins/chat/assets/javascripts/discourse/initializers/chat-keyboard-shortcuts.js",
-    "lineNumber": 88,
-    "args": [
-      {
-        "argValue": "event",
-        "argType": "variable",
-        "argPosition": 1
-      },
-      {
-        "argValue": [
-          {
-            "key": "context",
-            "valueType": "property"
-          }
-        ],
-        "argType": "object",
-        "argPosition": 2
       }
     ],
     "comments": null
@@ -2224,7 +2385,7 @@
   {
     "eventId": "chat:toggle-close",
     "filePath": "/plugins/chat/assets/javascripts/discourse/initializers/chat-keyboard-shortcuts.js",
-    "lineNumber": 113,
+    "lineNumber": 287,
     "args": [
       {
         "argValue": "event",
@@ -2237,7 +2398,7 @@
   {
     "eventId": "bookmarks:changed",
     "filePath": "/plugins/chat/assets/javascripts/discourse/lib/chat-message-interactor.js",
-    "lineNumber": 374,
+    "lineNumber": 483,
     "args": [
       {
         "argValue": "bookmarkFormData.saveData",
@@ -2255,7 +2416,7 @@
   {
     "eventId": "chat:open-url",
     "filePath": "/plugins/chat/assets/javascripts/discourse/routes/chat.js",
-    "lineNumber": 66,
+    "lineNumber": 82,
     "args": [
       {
         "argValue": "url",
@@ -2268,7 +2429,7 @@
   {
     "eventId": "chat:open-url",
     "filePath": "/plugins/chat/assets/javascripts/discourse/routes/chat.js",
-    "lineNumber": 71,
+    "lineNumber": 87,
     "args": [
       {
         "argValue": "url",
@@ -2281,28 +2442,64 @@
   {
     "eventId": "chat:toggle-close",
     "filePath": "/plugins/chat/assets/javascripts/discourse/routes/chat.js",
-    "lineNumber": 76,
+    "lineNumber": 92,
     "args": [],
     "comments": "Full page mode - close any open drawer"
   },
   {
+    "eventId": "chat:message-sent",
+    "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat-api.js",
+    "lineNumber": 202,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "channelId",
+            "valueType": "variable"
+          },
+          {
+            "key": "messageId",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "notifications:changed",
+    "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat-pane-pending-manager.js",
+    "lineNumber": 64,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "notifications:changed",
+    "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat-pane-pending-manager.js",
+    "lineNumber": 81,
+    "args": [],
+    "comments": null
+  },
+  {
     "eventId": "chat:refresh-channel-members",
     "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat-subscriptions-manager.js",
-    "lineNumber": 467,
+    "lineNumber": 571,
     "args": [],
     "comments": null
   },
   {
     "eventId": "notifications:changed",
     "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat-tracking-state-manager.js",
-    "lineNumber": 110,
+    "lineNumber": 117,
     "args": [],
     "comments": null
   },
   {
     "eventId": "chat:toggle-expand",
     "filePath": "/plugins/chat/assets/javascripts/discourse/services/chat.js",
-    "lineNumber": 437,
+    "lineNumber": 432,
     "args": [
       {
         "argValue": "this.chatStateManager.isDrawerExpanded",
@@ -2313,28 +2510,67 @@
     "comments": null
   },
   {
+    "eventId": "composer:insert-block",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-bot-docked-composer.gjs",
+    "lineNumber": 329,
+    "args": [
+      {
+        "argValue": "quotedText1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:post-submitted",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-bot-docked-composer.gjs",
+    "lineNumber": 362,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "topicId",
+            "valueType": "property"
+          },
+          {
+            "key": "userPostNumber",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "discourse-ai:bot-header-icon-clicked",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-bot-header-icon.gjs",
-    "lineNumber": 55,
+    "lineNumber": 50,
     "args": [],
     "comments": null
   },
   {
     "eventId": "discourse-ai:new-conversation-btn-clicked",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-bot-sidebar-new-conversation.gjs",
-    "lineNumber": 30,
+    "lineNumber": 39,
     "args": [],
     "comments": null
   },
   {
     "eventId": "AI_RESULTS_TOGGLED",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-full-page-search.gjs",
-    "lineNumber": 67,
+    "lineNumber": 140,
     "args": [
       {
         "argValue": [
           {
             "key": "enabled",
+            "valueType": "boolean"
+          },
+          {
+            "key": "autoEnabled",
             "valueType": "boolean"
           }
         ],
@@ -2347,12 +2583,96 @@
   {
     "eventId": "AI_RESULTS_TOGGLED",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-full-page-search.gjs",
-    "lineNumber": 156,
+    "lineNumber": 150,
     "args": [
       {
         "argValue": [
           {
             "key": "enabled",
+            "valueType": "undefined"
+          },
+          {
+            "key": "autoEnabled",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "AI_RESULTS_TOGGLED",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-full-page-search.gjs",
+    "lineNumber": 188,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "enabled",
+            "valueType": "boolean"
+          },
+          {
+            "key": "autoEnabled",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "ai-quick-search:state-changed",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/connectors/search-menu-results-bottom/ai-quick-search.gjs",
+    "lineNumber": 91,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "searching",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "ai-quick-search:state-changed",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/connectors/search-menu-results-bottom/ai-quick-search.gjs",
+    "lineNumber": 117,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "searching",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:bot-reply-finished",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/initializers/ai-bot-replies.js",
+    "lineNumber": 139,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "topicId",
+            "valueType": "variable"
+          },
+          {
+            "key": "postId",
             "valueType": "undefined"
           }
         ],
@@ -2363,21 +2683,32 @@
     "comments": null
   },
   {
-    "eventId": "AI_RESULTS_TOGGLED",
-    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/components/ai-full-page-search.gjs",
-    "lineNumber": 193,
+    "eventId": "discourse-ai:bot-reply-started",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/initializers/ai-bot-replies.js",
+    "lineNumber": 148,
     "args": [
       {
         "argValue": [
           {
-            "key": "enabled",
-            "valueType": "boolean"
+            "key": "topicId",
+            "valueType": "variable"
+          },
+          {
+            "key": "postId",
+            "valueType": "undefined"
           }
         ],
         "argType": "object",
         "argPosition": 1
       }
     ],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:new-conversation-btn-clicked",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/initializers/ai-conversations-sidebar.js",
+    "lineNumber": 58,
+    "args": [],
     "comments": null
   },
   {
@@ -2407,41 +2738,167 @@
     "comments": null
   },
   {
+    "eventId": "discourse-ai:bot-pm-reply-created",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/ai-bot-docked-submit.js",
+    "lineNumber": 82,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "topicId",
+            "valueType": "variable"
+          },
+          {
+            "key": "postId",
+            "valueType": "undefined"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "discourse-ai:force-conversations-sidebar",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/ai-conversations-sidebar-manager.js",
-    "lineNumber": 105,
+    "lineNumber": 116,
     "args": [],
     "comments": null
   },
   {
     "eventId": "discourse-ai:stop-forcing-conversations-sidebar",
     "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/ai-conversations-sidebar-manager.js",
-    "lineNumber": 166,
+    "lineNumber": 170,
     "args": [],
     "comments": null
   },
   {
-    "eventId": "composer:replace-text",
-    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/image-caption-popup.js",
-    "lineNumber": 29,
+    "eventId": "discourse-ai:answer-failed",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/discobot-discoveries.js",
+    "lineNumber": 89,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:answer-failed",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/discobot-discoveries.js",
+    "lineNumber": 290,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:answer-failed",
+    "filePath": "/plugins/discourse-ai/assets/javascripts/discourse/services/discobot-discoveries.js",
+    "lineNumber": 310,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "upload-mixin:discourse-ai-rag-uploader:add-files",
+    "filePath": "/plugins/discourse-ai/test/javascripts/integration/components/ai-tool-editor-form-test.gjs",
+    "lineNumber": 70,
     "args": [
       {
-        "argValue": "match",
-        "argType": "variable",
+        "argValue": "undefined",
+        "argType": "undefined",
         "argPosition": 1
-      },
-      {
-        "argValue": "replacement",
-        "argType": "variable",
-        "argPosition": 2
       }
     ],
     "comments": null
   },
   {
+    "eventId": "upload-mixin:discourse-ai-rag-uploader:add-files",
+    "filePath": "/plugins/discourse-ai/test/javascripts/integration/components/rag-uploader-test.gjs",
+    "lineNumber": 145,
+    "args": [
+      {
+        "argValue": "undefined",
+        "argType": "undefined",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "full-page-search:ai-results-toggled",
+    "filePath": "/plugins/discourse-ai/test/javascripts/integration/connectors/ai-search-notices-test.gjs",
+    "lineNumber": 16,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "enabled",
+            "valueType": "boolean"
+          },
+          {
+            "key": "autoEnabled",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "full-page-search:trigger-search",
+    "filePath": "/plugins/discourse-ai/test/javascripts/integration/connectors/ai-search-notices-test.gjs",
+    "lineNumber": 22,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "ai-quick-search:state-changed",
+    "filePath": "/plugins/discourse-ai/test/javascripts/integration/connectors/ai-search-notices-test.gjs",
+    "lineNumber": 33,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "searching",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:conversations-sidebar-updated",
+    "filePath": "/plugins/discourse-ai/test/javascripts/unit/services/ai-conversations-sidebar-manager-test.js",
+    "lineNumber": 20,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:conversations-sidebar-updated",
+    "filePath": "/plugins/discourse-ai/test/javascripts/unit/services/ai-conversations-sidebar-manager-test.js",
+    "lineNumber": 31,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:conversations-sidebar-updated",
+    "filePath": "/plugins/discourse-ai/test/javascripts/unit/services/ai-conversations-sidebar-manager-test.js",
+    "lineNumber": 54,
+    "args": [],
+    "comments": null
+  },
+  {
+    "eventId": "discourse-ai:conversations-sidebar-updated",
+    "filePath": "/plugins/discourse-ai/test/javascripts/unit/services/ai-conversations-sidebar-manager-test.js",
+    "lineNumber": 57,
+    "args": [],
+    "comments": null
+  },
+  {
     "eventId": "header:update-topic",
     "filePath": "/plugins/discourse-assign/assets/javascripts/discourse/initializers/extend-for-assigns.js",
-    "lineNumber": 506,
+    "lineNumber": 470,
     "args": [
       {
         "argValue": "topic",
@@ -2452,9 +2909,87 @@
     "comments": null
   },
   {
+    "eventId": "bookmarks:changed",
+    "filePath": "/plugins/discourse-data-explorer/assets/javascripts/discourse/controllers/group/reports/show.js",
+    "lineNumber": 116,
+    "args": [
+      {
+        "argValue": "bookmarkFormData.saveData",
+        "argType": "property",
+        "argPosition": 1
+      },
+      {
+        "argValue": "bookmark.attachedTo",
+        "argType": "called_function",
+        "argPosition": 2
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:replace-text",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/composer-event-editor.gjs",
+    "lineNumber": 72,
+    "args": [
+      {
+        "argValue": "parsed1.full",
+        "argType": "property",
+        "argPosition": 1
+      },
+      {
+        "argValue": "newBlock1",
+        "argType": "variable",
+        "argPosition": 2
+      },
+      {
+        "argValue": [
+          {
+            "key": "skipNewSelection",
+            "valueType": "boolean"
+          },
+          {
+            "key": "skipFocus",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 3
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "composer:replace-text",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/composer-event-editor.gjs",
+    "lineNumber": 83,
+    "args": [
+      {
+        "argValue": "parsed1.full",
+        "argType": "property",
+        "argPosition": 1
+      },
+      {
+        "argValue": "",
+        "argType": "string",
+        "argPosition": 2
+      },
+      {
+        "argValue": [
+          {
+            "key": "skipNewSelection",
+            "valueType": "boolean"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 3
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "calendar:invitee-left-event",
-    "filePath": "/plugins/discourse-calendar/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
-    "lineNumber": 42,
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
+    "lineNumber": 133,
     "args": [
       {
         "argValue": [
@@ -2475,21 +3010,12 @@
   },
   {
     "eventId": "calendar:update-invitee-status",
-    "filePath": "/plugins/discourse-calendar/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
-    "lineNumber": 56,
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
+    "lineNumber": 222,
     "args": [
       {
-        "argValue": [
-          {
-            "key": "status",
-            "valueType": "variable"
-          },
-          {
-            "key": "postId",
-            "valueType": "property"
-          }
-        ],
-        "argType": "object",
+        "argValue": "data1",
+        "argType": "variable",
         "argPosition": 1
       }
     ],
@@ -2497,18 +3023,83 @@
   },
   {
     "eventId": "calendar:create-invitee-status",
-    "filePath": "/plugins/discourse-calendar/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
-    "lineNumber": 70,
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/discourse-post-event/status.gjs",
+    "lineNumber": 225,
+    "args": [
+      {
+        "argValue": "data1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "calendar:update-invitee-status",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/livestream/zoom-page.gjs",
+    "lineNumber": 149,
+    "args": [
+      {
+        "argValue": "appEventData1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "calendar:create-invitee-status",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/components/livestream/zoom-page.gjs",
+    "lineNumber": 152,
+    "args": [
+      {
+        "argValue": "appEventData1",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "calendar:update-invitee-status",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/lib/livestream-rsvp.js",
+    "lineNumber": 92,
+    "args": [
+      {
+        "argValue": "data",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "calendar:create-invitee-status",
+    "filePath": "/plugins/discourse-events/assets/javascripts/discourse/lib/livestream-rsvp.js",
+    "lineNumber": 95,
+    "args": [
+      {
+        "argValue": "data",
+        "argType": "variable",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "calendar:create-invitee-status",
+    "filePath": "/plugins/discourse-events/test/javascripts/acceptance/upcoming-events-calendar-test.js",
+    "lineNumber": 305,
     "args": [
       {
         "argValue": [
           {
             "key": "status",
-            "valueType": "variable"
+            "valueType": "string"
           },
           {
             "key": "postId",
-            "valueType": "property"
+            "valueType": "integer"
           }
         ],
         "argType": "object",
@@ -2519,8 +3110,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 37,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 48,
     "args": [
       {
         "argValue": [
@@ -2537,8 +3128,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 53,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 64,
     "args": [
       {
         "argValue": [
@@ -2555,8 +3146,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 93,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 96,
     "args": [
       {
         "argValue": [
@@ -2573,8 +3164,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 124,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 145,
     "args": [
       {
         "argValue": [
@@ -2591,8 +3182,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 141,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 188,
     "args": [
       {
         "argValue": [
@@ -2609,8 +3200,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 153,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 232,
     "args": [
       {
         "argValue": [
@@ -2627,8 +3218,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 172,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 299,
     "args": [
       {
         "argValue": [
@@ -2645,8 +3236,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 201,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 322,
     "args": [
       {
         "argValue": [
@@ -2663,8 +3254,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 218,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 339,
     "args": [
       {
         "argValue": [
@@ -2681,8 +3272,8 @@
   },
   {
     "eventId": "page:changed",
-    "filePath": "/plugins/discourse-calendar/test/javascripts/integration/components/upcoming-events-list-test.gjs",
-    "lineNumber": 239,
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 351,
     "args": [
       {
         "argValue": [
@@ -2698,33 +3289,145 @@
     "comments": null
   },
   {
-    "eventId": "ace:resize",
-    "filePath": "/plugins/discourse-data-explorer/assets/javascripts/discourse/controllers/admin-plugins/explorer/index.js",
-    "lineNumber": 119,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "ace:resize",
-    "filePath": "/plugins/discourse-data-explorer/assets/javascripts/discourse/controllers/admin-plugins/explorer/queries/details.js",
-    "lineNumber": 137,
-    "args": [],
-    "comments": null
-  },
-  {
-    "eventId": "bookmarks:changed",
-    "filePath": "/plugins/discourse-data-explorer/assets/javascripts/discourse/controllers/group/reports/show.js",
-    "lineNumber": 121,
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 370,
     "args": [
       {
-        "argValue": "bookmarkFormData.saveData",
-        "argType": "property",
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
         "argPosition": 1
-      },
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 395,
+    "args": [
       {
-        "argValue": "bookmark.attachedTo",
-        "argType": "called_function",
-        "argPosition": 2
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 412,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 433,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 491,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 531,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 573,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "page:changed",
+    "filePath": "/plugins/discourse-events/test/javascripts/integration/components/upcoming-events-list-test.gjs",
+    "lineNumber": 581,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "url",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
       }
     ],
     "comments": null
@@ -2732,7 +3435,7 @@
   {
     "eventId": "policy:changed",
     "filePath": "/plugins/discourse-policy/assets/javascripts/discourse/initializers/extend-for-policy.gjs",
-    "lineNumber": 89,
+    "lineNumber": 98,
     "args": [
       {
         "argValue": [
@@ -2754,7 +3457,7 @@
   {
     "eventId": "discourse-reactions:reaction-toggled",
     "filePath": "/plugins/discourse-reactions/assets/javascripts/discourse/models/discourse-reactions-custom-reaction.js",
-    "lineNumber": 17,
+    "lineNumber": 18,
     "args": [
       {
         "argValue": [
@@ -2776,7 +3479,7 @@
   {
     "eventId": "discourse-solved:solution-toggled",
     "filePath": "/plugins/discourse-solved/assets/javascripts/discourse/components/solved-accept-answer-button.gjs",
-    "lineNumber": 28,
+    "lineNumber": 32,
     "args": [
       {
         "argValue": "post1",
@@ -2789,7 +3492,7 @@
   {
     "eventId": "discourse-solved:solution-toggled",
     "filePath": "/plugins/discourse-solved/assets/javascripts/discourse/components/solved-unaccept-answer-button.gjs",
-    "lineNumber": 28,
+    "lineNumber": 42,
     "args": [
       {
         "argValue": "post1",
@@ -2802,21 +3505,21 @@
   {
     "eventId": "composer-messages:close",
     "filePath": "/plugins/discourse-templates/assets/javascripts/discourse/services/d-templates.js",
-    "lineNumber": 70,
+    "lineNumber": 78,
     "args": [],
     "comments": null
   },
   {
     "eventId": "composer:show-preview",
     "filePath": "/plugins/discourse-templates/assets/javascripts/discourse/services/d-templates.js",
-    "lineNumber": 71,
+    "lineNumber": 79,
     "args": [],
     "comments": null
   },
   {
     "eventId": "discourse-templates:show",
     "filePath": "/plugins/discourse-templates/assets/javascripts/discourse/services/d-templates.js",
-    "lineNumber": 72,
+    "lineNumber": 80,
     "args": [
       {
         "argValue": [
@@ -2834,7 +3537,7 @@
   {
     "eventId": "composer:insert-block",
     "filePath": "/plugins/discourse-templates/assets/javascripts/discourse/services/d-templates.js",
-    "lineNumber": 103,
+    "lineNumber": 109,
     "args": [
       {
         "argValue": "template.content",
@@ -2845,9 +3548,62 @@
     "comments": "insert the content of the template in the composer"
   },
   {
+    "eventId": "composer-messages:create",
+    "filePath": "/plugins/discourse-workflows/assets/javascripts/discourse/initializers/workflows-composer-message.js",
+    "lineNumber": 44,
+    "args": [
+      {
+        "argValue": [
+          {
+            "key": "extraClass",
+            "valueType": "string"
+          },
+          {
+            "key": "templateName",
+            "valueType": "string"
+          },
+          {
+            "key": "title",
+            "valueType": "property"
+          },
+          {
+            "key": "body",
+            "valueType": "property"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
     "eventId": "poll:voted",
     "filePath": "/plugins/poll/assets/javascripts/discourse/components/poll.gjs",
-    "lineNumber": 190,
+    "lineNumber": 401,
+    "args": [
+      {
+        "argValue": "poll1",
+        "argType": "variable",
+        "argPosition": 1
+      },
+      {
+        "argValue": "this.post",
+        "argType": "property",
+        "argPosition": 2
+      },
+      {
+        "argValue": "castVote1",
+        "argType": "variable",
+        "argPosition": 3
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "poll:voted",
+    "filePath": "/plugins/poll/assets/javascripts/discourse/components/poll.gjs",
+    "lineNumber": 604,
     "args": [
       {
         "argValue": "poll1",
@@ -2868,24 +3624,55 @@
     "comments": null
   },
   {
-    "eventId": "poll:voted",
-    "filePath": "/plugins/poll/assets/javascripts/discourse/components/poll.gjs",
-    "lineNumber": 448,
+    "eventId": "header:keyboard-trigger",
+    "filePath": "/themes/concord/javascripts/discourse/api-initializers/concord-sidebar.gjs",
+    "lineNumber": 220,
     "args": [
       {
-        "argValue": "poll1",
-        "argType": "variable",
+        "argValue": [
+          {
+            "key": "type",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
         "argPosition": 1
-      },
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "header:keyboard-trigger",
+    "filePath": "/themes/concord/javascripts/discourse/components/channel-header.gjs",
+    "lineNumber": 165,
+    "args": [
       {
-        "argValue": "this.post",
-        "argType": "property",
-        "argPosition": 2
-      },
+        "argValue": [
+          {
+            "key": "type",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
+      }
+    ],
+    "comments": null
+  },
+  {
+    "eventId": "header:keyboard-trigger",
+    "filePath": "/themes/concord/javascripts/discourse/components/channel-header.gjs",
+    "lineNumber": 173,
+    "args": [
       {
-        "argValue": "this.vote",
-        "argType": "property",
-        "argPosition": 3
+        "argValue": [
+          {
+            "key": "type",
+            "valueType": "string"
+          }
+        ],
+        "argType": "object",
+        "argPosition": 1
       }
     ],
     "comments": null
